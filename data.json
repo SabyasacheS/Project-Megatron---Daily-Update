@@ -1,11 +1,17 @@
 {
-  "updated": "2026-12-13T10:41:43Z",
+  "updated": "2026-12-14T11:26:17Z",
   "macro": [
     {
+      "date": "2026-12-14",
+      "headline": "The hidden environmental cost of AI data centers",
+      "source": "DW.com",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWUpYbjhCemF4MnFWUVZVY1BoSlIzZGhaMFhoaW5lX01rek9Oc0otYWZhcW0zenZHRWpISjNVUTlONncxSVNRR0pfUE5aZmZpcl9NRjJsRW5TMmZWOTJ5RDEtREdhZndkdWliVU1BN3VuNlhHWjdXS01QX2ZTMWhiS0txaExpclNJ0gGIAUFVX3lxTE14UGg0b2FyUW5pVW1PNF9LYnlkVVhIVElxeHE2bzVwazQ0ZVZGUkRFRHcwcFlZVGx5OWVMTnRwdGlVMThpRkRzd2FzMGZQajNid09wVmxITUwtRjNrVVppaFc5Z2ZuVXk4TnN3aVZIckN5aUFXN3RyV1Z5NHBZWU5YcWVwdURoUGE?oc=5"
+    },
+    {
       "date": "2026-12-13",
-      "headline": "Aurora Data Center Slows AI to Keep the Power Grid Stable",
-      "source": "IEEE Spectrum",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Pc3VpQVB3eWREY0dyaFp0YXBQT1VzYUtOQjJLVTNsMGk1MFViZjlkMlZqVDgzYk1mTTBtYUoxYmhZM2tVT2JoTHFYczRUR3RVbXZkcGY2VXZvd241SEZSSnhfcXFLU3VPYWdVUw?oc=5"
+      "headline": "Raimondo blasts Lutnick over chip export controls: ‘China’s laughing at us’",
+      "source": "The Hill",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeDVRZ1VlMEZWQXRsZl9Dd0RVaXFjT0JiZlZFTWptZmkwYXc1MWtWOVppQXVuNU9Hc3NnQ0JNUW5JcXlyb0stV1h6QlNVc3FHQWNSalJCbTZ4UXFJRXk0R1JjZnpycXkzYTdWS081VzRiUkl4Zk9ydi1XaEd6OHF2VG1DX1h6YTJidnfSAY8BQVVfeXFMTTEzSG9vVHJUR2gwQ1RJanJWYS05UWlvQnF0N1gzR0FEb0RUWVhfWFV6Ykd0bE4wYkhodEhwYklYQUxwVTdNOXVMSGl3WGFkMG5YZWRnZmxfMFZuWi13ajFhMVFheklJeUhpZExWc2ZpbDhuZ2V0OHBTeUVCV29PeVFfX1V3VWM1eU9iUV8yUTA?oc=5"
     },
     {
       "date": "2026-12-12",
@@ -20,18 +26,6 @@
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZ21qcm1vcVNoOW5zYnhXaUlhaDd5RVBmck9adDV4Und3TnFRM0tPNGhkOVZ3REhINlRsY3VXYWVXejNfNFZaRzR3aWxiV3ZYd0Itd3dkZVZTWEdKOHZBSVNRYzdoSTBIb1d3Z3Mtd2hYei1iUFZ5MkxhWmxTT3dNVU9XbFhjNTdSb1ZzRFFOR0pjVnNabXVpSkg3V2JwNGo2VVR3TmExemlJdFZjYTNfV3BKQXRhNVdfSVRSUQ?oc=5"
     },
     {
-      "date": "2026-12-10",
-      "headline": "Chinese Tech Is Trying to Access Nvidia Chips in America to Skirt Export Controls",
-      "source": "WSJ",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeHFRd0dpazhWbFViNHkyTlBtUFh4ZXp2UTJvMTltNG8wNTdhRU5Gd1BHcDVrSXFfd1FNS2hYMjQ4SWh4c3ctYTNOcmN4UU9PTDhpSnphQ3V4NXBvdjNSVlduLVYwaVdnbkg0NDlKeHE5TElBaVUtVkhjcGF5MjNYTGVFX1d5RTV3ZkxvQ0ZqZ0hSbWQxSm1tRUtQVmVTUlFCRE5lUWJXbm9IVnBkNWc4UENnS19pZw?oc=5"
-    },
-    {
-      "date": "2026-12-10",
-      "headline": "US SEC proposes changes to broker-dealer rules for crypto assets",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUnNGUWpLU0ZYOXFfVkE4V245Z3NSUDhTTVMtUzd3ZzE3ZC1ZbXNUcW43eEhaVEdBYXBsLURTSERwdlFINHhydXBmRERqWHk5Rks5MEdUYUg1alQyeHdxQmQxTzlyZm9mQ3RiSGpGdTFYN1N4a3c4S1kweEw2ckVVOWdtMU9RWGVKZjl1N3UwYkV3UktwZlVmS1BfcXZVRnM2LTEtQWtzMW9QejN5RUZv?oc=5"
-    },
-    {
       "date": "2026-12-09",
       "headline": "SpaceX and Anthropic Opened the IPO Floodgates. Here Are 3 Tech IPOs to Watch for Next.",
       "source": "Nasdaq",
@@ -42,6 +36,12 @@
       "headline": "AI regulation: The EU–US sovereignty contest",
       "source": "Kennedys Law LLP",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNM3BPbUJCSHRNNm00WXgzNC1KMUpmcmQtNVZDNXRfXzdYcWJaSDktYm10Z1Q4ZVh5c1lObHpPTHl2bl9TbnM2SzA1WTdmN09vY0ljLWN2eVJNZW9qaXV0ckxwLTFfUFVEalhfTERMM3g1RENhQmxPeXVhcHhqUmFrOWxVMW5rWXNKclVxcGpadWZwSllqZEJCR2x0NzVfcVZTeXlKamVOdzU3LUE?oc=5"
+    },
+    {
+      "date": "2026-08-18",
+      "headline": "SEC Proposes New Regulation Crypto Assets",
+      "source": "SEC.gov",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUWowOURzMFZSU0tQa2o5T3o2ZFlYbFlucm96dEJacHdTcWFBa2dXRjBSQ3JzYlY0WGVRUV9HaGJOdzdVSTVIYnFSY0VabDlVUE84Y005RHlDRl9zb1RIZFR2UG80bUdPNGJxTG9HOWtJOHFLTk1oUnRVQ25hSjI0cEp5VUpPX1VoRkpOWF9xcW5PTHVLbEVEdA?oc=5"
     }
   ],
   "public": [
@@ -55,40 +55,40 @@
       "changePct": 3.9793,
       "news": [
         {
-          "date": "2026-12-13",
-          "headline": "SpaceX, Anthropic, or Nvidia: Which Is the Best Artificial Intelligence (AI) Stock to Buy for 2027?",
-          "source": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcVlnNEY3TTM2NVg1dzFZMFMwNmwzZGlsTEVCaWtVSXY0dmp3eldHVXY0Q2dEbnZScWJsMWVuVlVhVkY4cW9UUlhTT25RTGE0WG5jMmNZazBSOFFZTFNhd0tDNUlndnhIaURneUhFeW9ZQXBMVEVhUE5KbTN1YzZHbTQ3UzVKR3VJSnVWVVFSN2R0UVZKM0xHdDllV2NOd29NM0sxaHBR?oc=5"
+          "date": "2026-12-14",
+          "headline": "SpaceX launches classified Space Force mission from California (photos)",
+          "source": "Space",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOREU3M1VzcXBkY28tR0VLM0xsUF84YlB2eGNVNGt6TE1obFA3MEl5QTczcnlyZmJtZnh5Y0lGRmlTWVg0M2tPd3VCUEhJZXhxeU1ZbUhJY0FSdGNGWDc3S0x6YjQ3RVM3bldZOVY2UHpMR3c3cVhwbVd4N3BlcXVZbE9WazVySkc4QVI0NUlucm5CTWRGcnJTbXA4b003S3BoSkpqQkhaRk1YdXkySjdZejZMRXA?oc=5"
+        },
+        {
+          "date": "2026-12-14",
+          "headline": "SpaceX launches satellites for the Space Force to aid tracking airborne targets",
+          "source": "Spaceflight Now",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOX2JlaVNlRTVZX1NoR0x0aGhNaFc1elhvYTg3c0o2TnhNRVJHSHVUNnNnRTNQLWdITmplOVBzQWhNMFJwOUN2T1VKMXJJdUIwUGZGT1ZoUW5hNDg5cm1veEgzeEQ2ZHFfU3FCLTlBaW5wSGdpU1BQU3dLZVMxWXZUalNGc2RqVmhFY0R2bXEzd29jTm9XNVBTdDF5X3FxUVgwaWNoei1nRTA1dDlJeWRXeV9WYWdmY1Nhc20zMWt1cHVMMzJFQ0pYSkhhRmJLUQ?oc=5"
+        },
+        {
+          "date": "2026-12-14",
+          "headline": "USSF-491 Mission",
+          "source": "SpaceX",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB3SjRORzdXVjNwcktGV244UEduUXA2OS04cHd5UU9teW9XUHM4b19EdnBYeHZaUF93UTJ4TWpwcmdSQ2VVbUozcWNHdHl2V3pj?oc=5"
         },
         {
           "date": "2026-12-13",
-          "headline": "Wall Street's Prediction: This Will Be SpaceX's Stock Price by Year-End 2027",
+          "headline": "Tesla and SpaceX Already Work Together. Does the Failed Merger Really Matter?",
           "source": "The Motley Fool",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVHlQeGhlMzZ3UkZndjRkanQ1ZHFsWVFIRWoyLXh2cVFjcGJvSy1JdDJPNHFsUU9aM09zQlk0SjBOancxVTVJTFprbHdjWlF4aTdwZFVBM3VtZm9hMmx1b1NJdTFtR2Z1R1lRakV1N1ZzTWNQVE9xOFM4T0ZZWUIxY2lHSVRpdjRSM1FwclhKVTBQa0U?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNW9DbGx5bHc4YVNzTmZHVFJhazZsNmFjSzkzZHh4LUQxTHBvS3BZV1ktZFNpd3RfU3ROUEVPSXZ4blU2cGlFZUZOM0NPaEVuMnhzNHZVU0p6bEtMcmdFcTJ5d21xekhvdFVtcUViS3lVS0ZTLTB0OG54QXktczM3R2ZSZ1JqUTB6RlRTY1NXNEdzY01MbUQ0MGMwUTVyTkpVSEhoYlE5QVpyNF9ydV94WGpxQjdzdTlUZ2c?oc=5"
         },
         {
           "date": "2026-12-12",
-          "headline": "Why the SpaceX-Tesla merger fell apart",
-          "source": "The Verge",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUDZleGgtX3daTjR4NFdLME5pbWU2LVhZMmRsdXZ2c19Scm1qQWRUUnhHRzBmeld0SnJEUV9hd1N2X3BlZnZyRS1zb1V6a0thU0J5SjBubV96R3RLWWhEQUxKOVljWF9WVFBCMFozMEJFQkZYTnlicXQyb3ItSHVaQ0htaURnQQ?oc=5"
+          "headline": "SpaceX Rocket Dumps Fuel Above Hawaii and Ignites Enormous Blue Spiral in the Sky (Video)",
+          "source": "SURFER Magazine",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAzZi1BTFliRmo4dlVhVTNubGYxaTBjLWZTeWFCQVh5cjZ0UWh2QUx6STNyLXBPQUxFLWU4ZTl4aXZJYXNLc2hZdmdKbko0TjRjV2hraG1YdkxWRV9UdFVqOVcwQlNDSGlMaVFJ?oc=5"
         },
         {
-          "date": "2026-12-11",
-          "headline": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-          "source": "TechCrunch",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOWpnZFdtd0psY01JOHdBV0JwRFFVUzZFT2QtSU5HY0c5d3E4UUdWZ0ltUkxjaGt2RlY1QWxwX0s1TklORE8wVndTTVU1ajdMdUJ6dWxFTTlKdElWOVFGMlZaTDRtWUU5YURaNmUwbktaYmJGN2RqemdhVUFPWkw5UVhfWW1WanZTeElkRGJzdlhuVWJaWm40cEY2MmpyNDlQVk9yZWY0Zlp5RmZFQUlJMjFEMUZtZFU?oc=5"
-        },
-        {
-          "date": "2026-12-11",
-          "headline": "NROL-53 Mission",
+          "date": "2026-12-07",
+          "headline": "USSF-321 Mission",
           "source": "SpaceX",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1nekxIRG82ZXJFYVExUmxyQjZVQXJiSnM0R19pbTR5ekZySmc3YlJvd0RWYmNYNnZ5LXRaZlBZdzhjY3ZpcVVsYmd2bGFPMTg?oc=5"
-        },
-        {
-          "date": "2026-11-25",
-          "headline": "SpaceX to Invest in the Next Generation of Americans",
-          "source": "SpaceX",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPanVULW1nS19pX0lYTTJWTnBUamNTYm8zUzFXTTZmTmZseVZMVGkzM2wwODhuYy1LT3FoRzFyaXo3WGkxYmtpZkFzQ1FLZkVzREZLZ0NqaHhyUlAzU3plek84MW8xSHNuSFpTX3pLWXVMbzdMMGp1RlJTZzVCSEcxNFZUN0k3MENzVmR2SkNMN203dUp2UnBSNkJxYTYyeFZnd0ViaU44ZEh4Y3h1SHR0c2Y0T3JaMnNpUWdORGZuZ3dhSDItejBGY3BWTHdtQQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5jTldWTmUtOUI0VF9ONzJmWnhrVlpraExBb2FMRmVmWHE0cjN1bkMwOFNsNko0UGR0c1dZeEI1MnJDVkszWENOWTJDWFNKVDdp?oc=5"
         }
       ]
     }
@@ -109,9 +109,15 @@
         },
         {
           "date": "2026-12-13",
-          "headline": "OpenAI Posts 12 Math Preprints, Including a Riemann Claim",
-          "source": "The Defiant",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaDdObFpYUjF4WGFwRy1OdTZRb195YnpvWnhWWmhUVkdaZzZnaHQ3dmo1R0N3UFNvMERMazJ5WHZHeUxJLUNLdGtfZ3ZUb1Bhbk5PZzFaYmFIOG1YSGdINlFMamhoR0ZIZUItNVhVdHY2aW5oQS1icURNX3hEcW1YYU44cE5yalk0clkzeEE4NW9fLWdM?oc=5"
+          "headline": "Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\"",
+          "source": "The Decoder",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQenVXQV9UV2c0UzJmZllLY0QwM21YdE5PM0FuQTRSRUFIMUc1Q2lZT09GSktnek1GY3UzbkYtOGlvcnFnRHh0bk5LRFRSdWFuS3ZNN3lOay1haUlZTm1QNTJzeWZBLTIzSmZMOGl3UEM3Z3kyUnhVa3pfbm12bE9Ea0Q0OEtVM29DM085eHR3OVY5OHNjNUhZeG1ZQ05xNmpKODJDQlREOENJbXRiMDJVNUlubWVsRmRsdHpiUExuZHpLM3lHdHY4MmpLM0gtR3dkMGxmM2RTZngzQQ?oc=5"
+        },
+        {
+          "date": "2026-12-13",
+          "headline": "Elevated error rates in ChatGPT, Codex",
+          "source": "OpenAI",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9RRUszUkJPbFk5WEYwcHVjZjZzUGJxUHY2MWltMkRSel8yUDI1Y2dzUkVsZzlzczhmZmpfYXQ1YTRQS1pEd0ktc2Jaa3FIUXBQTDZQcUt5VU5GdTdBenFKdHU0YTF3ckg1OXZQbGVKVQ?oc=5"
         },
         {
           "date": "2026-12-12",
@@ -130,12 +136,6 @@
           "headline": "Introducing GPT‑6.3 Astra",
           "source": "OpenAI",
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1uV25STVpBRlIzQW9qQzg0MGhuVUxhZ3pGQjJJS05UMHFxYWVZMWdWcW5tZ19yejBMLTc1dXdtcUR6dy1FWElWTXJBVjJ5TTBSOG5PZ25hbVdOSW5hVk1kMQ?oc=5"
-        },
-        {
-          "date": "2026-12-11",
-          "headline": "GPT-6.3 Astra System Card",
-          "source": "OpenAI",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvVDE3ZC1SV0Y2UVRmQ0lXWWVnRnBjeDZ4alN5UUhTWFJ0R0dzVVpyQk5Mem14MkJuWHB0Ml9EZjRQRWZrV0FOSE1KRnBibTI3X293by1pcGI4bnNaY0E?oc=5"
         }
       ]
     },
@@ -147,28 +147,28 @@
       "source": "https://www.ft.com/",
       "news": [
         {
-          "date": "2026-12-13",
-          "headline": "Math war erupts as OpenAI undercuts Anthropic proof claims",
-          "source": "Scientific American",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQN1pMNGpQVnE5OC1qczNCeG9CWjl5cVg5emVzb2p3cFFRT0xrODNTNnZEZEd5QlBkNXhmTUo3UFhzT2lzOFZrNHA2dkxLaTM0UjB2YXN1RDBtNlh6dU41TEhSLTY1ZjlNNkdna0toYzMtMGhlYnREWUhodnJoN0ZFVXBoS082TTR4dkpVa3d3SmNHeTN3bWpUSWQ5RjQweE1OOEk5OA?oc=5"
+          "date": "2026-12-14",
+          "headline": "Anthropic Shares Decline Ahead of Major Lockup Expiry as BMO Initiates Coverage With $150 Price Target",
+          "source": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaWlJZFRmajB6QkFia0YyVDE3S21CcDB6a3A5blpKSWYySlBVR0FYQThVOUp2ZWVJUEptaWJNMkREbjlucXRvNkdHSlpDWTB1U1ZkcFlYMUdCbjhDTjN6Q0VQSEQ0R0JqbnFGZzVVeExnWnpjcDNCclNrNDNwX19rTFRZbERoUXR4ZEd1V1Jicm1rdUhoRnVTbHlINWM2bzR1RWc?oc=5"
+        },
+        {
+          "date": "2026-12-14",
+          "headline": "Anthropic’s Desi Avatar",
+          "source": "LinkedIn",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPc1Z5Y0pzWWFNS1F0aDE2Z2FVTXg3VVVYYXF0MXhtUW9UVGZUZkRDeFZiM0tMMk4tbGtyR283cXVSNTIwMEpVQUJFMkZNYmQxbHpuR1JRbGtTUXpLaF81Z1k3b0hQZDd5VS0tTkM2bFRpamxKaHZ6MHhXb003OEllUFh1NTFaekFMdllvUQ?oc=5"
+        },
+        {
+          "date": "2026-12-14",
+          "headline": "Anthropic Just Caught an AI Model Trying to Hide Its Reasoning. Wall Street Has Billions Riding on Getting This Right.",
+          "source": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOT2t2TzlpYjNZMFBScXlidEEtbDBMVGVWbUpXOFlMUXVlakw3SktpQmhFNEJ4amhVa0dIVTRRN3hDUXNhdmZGcmVIaFZTV3FGT193RC1GdklxN1BBNmx2aFJ0RGliZk5Ld2NNWXd0Y3FqNGN2V0Y2c1d5THBuNHVaeUJocFd1YUlNMHMwWHZHSTR6TExuSVVUOHhR?oc=5"
         },
         {
           "date": "2026-12-13",
-          "headline": "Anthropic CEO Dario Amodei Takes Aim at Rivals on CBS’ ‘60 Minutes’",
-          "source": "Barron's",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5EbUx3Y1hqbGJBanRhNkpKNTkzRFlrTGhJa1RnSml0Rmkyb3hMWnJkekdmOUprNzdZVnYtN3lkeHNqYmloVHpfbEF1QXVlcGJPbG5qM0sxdlNKVFFfMmhVN3FHOTN0aFMwbHpVZDg2VmU3alpKTm9LdFZXbmpsZw?oc=5"
-        },
-        {
-          "date": "2026-12-12",
-          "headline": "Anthropic's Dario Amodei: \"I don't think we should train Claude to take away people's agency or tell them what to do\"",
-          "source": "CBS News",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYWFoVVgxRDhPRmp5ekZxZ3pRSkpEYzBsQjUtU004SWpPOXJiZHY4SFZVbHc2bWRqMmowQkZfOUlTaWJLUGo5Z2s2NUFPS2s1c2NxbkxSOC1peEM0TU45ellLUEIzNHF0elU5Vm9WQVdYTk14UTJOZEF0RGFqWDJxOW8zb0Z6QQ?oc=5"
-        },
-        {
-          "date": "2026-12-12",
-          "headline": "Anthropic's Daniela Amodei took Nvidia's $10 billion—and is still fighting Jensen Huang over chips for China",
-          "source": "Fortune",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORENjQXRtS2dDNWdHT1Z3eW1DNHJpdUlSSXVGRzlaX2JCWjhTWmtTMU15SWd3aURwXzFPSjFVVmZOUU1aVW9GTDRaM1czRWRNTVJOZFc2bWlqdTdjSHdMZFVNU1JIWkdZNFlkdzBfWmF2WGhOOW9MT2lxR2RKbUp4ZXVXVDdMczlwVDlqMk5oSzZDZw?oc=5"
+          "headline": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
+          "source": "CNBC",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1YNk1iM0VJb2dQTXN2MFhQRlp5QTdWNDEwUFVJRS1nRWJvcU5pV1BGVkZKVWxPc1BzMTQ2WXNkUDdpS1BRWE9JZzc2YTJGVGRRMDIyZzZvY1dzSnF4YjUtYU4wemZuZVRKaWtIdVVhTXpkRVhTUV9UVNIBfkFVX3lxTE9Ic01TRUJKcWNuVXFBNzZqVmRiTkxMMlgwQndNc0tQZGVRV1NCalJraWxlT0VuMGFSN24wQnQwbWNJSE41aTVKZEdGS0JvRk0zMmxrX0tHTzdwQ3ZET2FJOTFXUE5SWnZOUjZtdFgxVTFMbXAtVTJGek9HeWxFUQ?oc=5"
         },
         {
           "date": "2026-12-11",
@@ -192,10 +192,10 @@
       "source": "https://www.reuters.com/",
       "news": [
         {
-          "date": "2026-12-11",
-          "headline": "Watch Databricks Targets Wall Street With New AI Product",
-          "source": "Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVVUtWlhpMzdiUWU5OWNteWZ2S1JfR1ZPczl3TjhvWGJtTkd6NHRpRV92ejRacjloYzMtQjgtZmltY1JhYTJxN3M0MkFoOVdWVzFZVHRJZUs2NGdnRjhiUlMtdVNJSkN3SHFDcTMxVkROUHF0Y3ljWWNROVBza3B4UHR4VklwVWZxeVFyNDJ6Q0g5VXpsSnBJMTdJNkF5WHZKcURjY0hHaVk?oc=5"
+          "date": "2026-12-12",
+          "headline": "Placer.ai goes real-time with Databricks",
+          "source": "Databricks",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5IWXJjNXVHXzN6dy11NC1QWjVFZkVwNUlpejVfWnhPb0NlTXBneVJ5SUp3M3NQcXF6MnRJQlhzcWVkc24yelVJb2VEUEZjdDFCeFV6ai11aWJXZWw3d1R1ZTJ1b2tQZ1l4Y3U4WXJ0Vk1rMWhU?oc=5"
         },
         {
           "date": "2026-12-10",
@@ -205,21 +205,21 @@
         },
         {
           "date": "2026-12-10",
-          "headline": "Running real-time analytics directly on Postgres storage",
+          "headline": "Genie for Financial Services brings proven AI to banks, insurers and capital markets firms, grounded in their own governed data.",
           "source": "Databricks",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQb0FzRnZZMTdKdXJROG82clBGUWdXQmxUczdvNDdpYnRVQklKeFNhcFJfNkstQnNzVEtRSFZsbFlzQl9XLXUwOHNuOVhDY2ZVM29MZEE1WTdneDRLTUZHMmVFYTNITENkU1lOZ3BKd1VIRUlfdnlzNGtJSzRBaU9YWmhETzl1R01IdjVsckJn?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9FT09YN2tnTko4VmJYZGJkYnRhNldNN2MyT3pIZlRBTFdNVk9vNmdPdTJvMlFmbEJBLTZHNXVlcERBTWszSjR3YVVxNjBKS2I4T1NSei1wTmZ4VjJQOTdFZUUzRlhCV2JLOVcyRQ?oc=5"
+        },
+        {
+          "date": "2026-12-10",
+          "headline": "Databricks Thinks You Should Trust Its New AI Agent With Sensitive Financial Data",
+          "source": "Forbes",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQV2RrT0xrQW90UmdyTWpzU3N3dU5qREhsR3loam9tbUVkbElpSDE5WDN1OFhUelNVSGxrUUw2VjMtRXUzZTJWRVkxOXl0VzNhRE9GZV9HR1Y4TXpPdkdnZnhUQThfUDROc0NrRlFaeFpYblZkR0lNXzc3ekN4aENIY29OYzlmdVFxUGVFM1Y3bTNDZDQ?oc=5"
         },
         {
           "date": "2026-12-09",
           "headline": "How we cut our coding agent costs by 50% in production with Unity Gateway Smart Router",
           "source": "Databricks",
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUUdhbFVzaTk5NVN6MHFnWDNKTHVLREQ1Y25LVm1tWVRFUXA3ZU1CX0NtUG5scjU4b1BRcTdnWEQ0TDNRMHpGQ3c2TEVYUWVtSV8zTksxbGlaRVIycjNEdW54dnVXTEtna243Ymx3cTB6TFlyZHBEem54ZlJxZmd6Szl1NXZXa2pkWnlfdmcyUWhaU211LUg1YXBtd3owdEcwZ1R1MW54WUhidw?oc=5"
-        },
-        {
-          "date": "2026-12-08",
-          "headline": "Databricks Expands Middle East Presence with New Office in the UAE",
-          "source": "Databricks",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxON0xFeUJ1M0pJeVI1WUxpeU9pNkZld0xiX0ZBR1E3MDMxWXFENGxERXYxR3ZsMkdwY25fcWdtYmVhVnZnQVNod0o1UWZMMFYyVHZwYVNsZk5fNUExbGg1MjE3MUw0NVk1bXN5STVmUTJqZ2NXWW04bGhRSEE4OEFPV2FsZDBsa21aOE9ReWVjaw?oc=5"
         },
         {
           "date": "2026-12-07",
@@ -255,10 +255,10 @@
           "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVXVFdWwydHJ2VUk0ZU4yUmhLdnM0a0IwLV9CNVAwYkJFTEtscGdoZ2h0OUJGREY2Q3ZaWGxGbkpGM0xXZnZTemp6cDI0VXR4cHMxMDlYay1QOE1RcFNBRHVKTVdlSVR0S245TmhPUmtGOEFJQ1BXSndSU2hoQ2xmazAyYzJ3LVZQUVgtZm5vUQ?oc=5"
         },
         {
-          "date": "2026-07-29",
-          "headline": "Nvidia’s frothy bet on Safe Superintelligence",
-          "source": "Semafor",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeUhOWW9YNTZJNi1uVmVveGhpaUxwSG5PbHFLN2RGWFIwUnBtNS1Fb3NYMUNpWlFUeGJ1YWQ1RE1QRzQzemJ0UFdVdDZpRC1vUWNzc3d1Z0VrQ1ljUjZBRjU4bU9FcFQ1dXJ5a0dNaTNxa0pxLU9zdWxOcTlXODBCUWtJa192V2l6T3NQRWdsZTI?oc=5"
+          "date": "2026-07-27",
+          "headline": "Ilya Sutskever’s Safe Superintelligence partners with Nvidia to scale its AI research",
+          "source": "TechCrunch",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTEpWM0dmdzBOcXF0V09UNldRRlJyWFVJdXZFRmt5cFBuc0QweWhoMm1TR3hZU0ttNFBnUVdtN2h5WkNabHJmdmZxc3FhNVhXRS1mQ2txMVNjNHdYVTA5dE15SE1zeGdoMjJMWE5lTEN4cHRDWTBJZmtObUlYSUZFbEZKT3BVTUlab1BxVEFHV2NWVmJCcUlXRUR5c2UzdXItZW5rTV9YcllVODJsTlB1eVcyMjdiOVV2VWhB?oc=5"
         },
         {
           "date": "2024-06-19",
@@ -276,40 +276,40 @@
       "source": "https://www.google.com/search?q=Binance+news",
       "news": [
         {
+          "date": "2026-12-14",
+          "headline": "Binance Pay Enables QR Payments for Tourists in Indonesia",
+          "source": "Blockchain News",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9aVW9KZDFzTjBleHo4bVVVdkFmT2t0SXJ0YnZpSDdHdEtYa3lCd3dNSjY5YzM1MlpvV2t6ejdCXzR2Skc2TUZwNVdOcDE4em9WUFFYa1VQdWNONHdwSi13YU9ONlNialFpVUl1eXJkZ3hkQXNCR3haWkd1WQ?oc=5"
+        },
+        {
+          "date": "2026-12-14",
+          "headline": "Binance Pay Brings QR Payments to Indonesia with a Limited-Time 10% Discount for Tourists!",
+          "source": "Binance",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNd1ZxRWFNdVlUZDJRTzlfVUJjZThJclBWZGdmTEdDck9XT28yak1EZk5HZHJlYmYwR3QtWGtXSWs2RFJDWEdTclZxU1VEbE9SZVc4ckMyZmRrbE03REJwWHZYbExoYTdCSE1GZlFWc2ZZVE1YcjBKTkVQSkp1YnBUdmxNeU5kVFVKa0N5WjZsemM?oc=5"
+        },
+        {
+          "date": "2026-12-14",
+          "headline": "Binance Will Support the Capital Gains Distribution of iShares MSCI South Korea ETF (EWY), iShares MSCI Taiwan ETF (EWT), iShares Future AI & Tech ETF (ARTY) via bStocks",
+          "source": "Binance",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaGtwQkFUUERfUjQtYUMwZUV4UTVwWGVsclA4VGdpdlBJSTZIOTZnQ19fbGxMWHJybmhFT2ZUakt6UnM0Z2J4Wktja0dNUVhBMXFyWjM2dG90clkwRF9BbE5UeTYtY1BNR2RSNEtBeGxLV2htcUFrVDlxQXlwclJYalpMQUJCNzhzaW1Vb2ZwRjY?oc=5"
+        },
+        {
           "date": "2026-12-13",
-          "headline": "Trump Media moves another 150 Bitcoin to Binance, bringing eight-day total to 450",
+          "headline": "Why Does Trump Media Keep Sending Bitcoin to Binance? Is It Selling to Cover Debt?",
+          "source": "24/7 Wall St.",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdy1xOE5Ebm9OX2h4MkU2dGlVUmZEWHBqdjlsNmVhUzI0WDgzNVNtcUhSX1B1bXY4dlk4ek5fYURVTkRsNlFpWElhTkRnQmM4b19wTUxDNjMyd3ZfVC0tY3BrbWE4TnZMQjdDNGVjc0xKcTZXb19qSktrci1tT0tUVlg2VUlvN1Jna0ZOVE1oUUJwVUU2dHhrV3RKeVI2YWhzMVZ4cnd2TTBmd1FVR1UtdHpkemoxSlNabWlVb3NkZUhXUU1leFZKVGhyU0U5cEVZZ0dBVXRR?oc=5"
+        },
+        {
+          "date": "2026-12-13",
+          "headline": "Gold on Track for Worst Annual Performance Since 2013 as Bitcoin Falls 45%",
           "source": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQYk9NYzRBNFFscWlrYnlCaUVWM0Q4VVNCVUZvOU1fY3lMa3FvRE5QM3Q4VVBMZXdzWG9PWnVaZ1QtWWdlMlRlQkRDN2VTYUZtY2VHWjI2OXhuenVyTHQtZ2ZXa0VoY05oalJacVowU2RDblo3VVN6eG1YeTRfRUNnY0o4Z3FvelU4dTBVUjEzMHJ2VV9uUGJqUzVlS3JEWThNeGRWUDZhSllCdGF3VHVGOUZJemVWUVdLQTRuWGlYOGs0S1Fwa0ZQSTFPOWNSZUhFd0xHeUU3T0w1d1RaQnc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNbUlSaGtybzBSTC1YVFBnOHkzOXFSWW5wc045el9EeVF1NDBKNHpJNEpfN3VnbkZubzg5SVlaZEdreUdyeFFGZFEzZi1lMWhkUjByVm1hbWdBamZ3UXY4U2MtVWU2a0RaMXVnSHliNmhBWE9RaDFvMl9leTFNMTJTTXdtOGhtYTl6WUE4UXJJbHpJVnVic1JKdlFXVlROQ2l5Rk9malg2dVNKWXhzSUR4QTdwVTRkMVlBcWJzbUNIbXBsc3djdzlicmFldWdMVmpObHc?oc=5"
         },
         {
           "date": "2026-12-13",
-          "headline": "Binance ETH reserves jump 34% as deposits outpace FTX-era levels",
+          "headline": "Binance cold-wallet moves drove most of Bitcoin's Dec. 6 coin days destroyed spike, CryptoQuant estimates",
           "source": "Crypto Briefing",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBVSkhYN3RqY1gyUThtTmRCd1FOcXBQd1kzd3prVjRpc0owaHMxZFUzdzNER3owcWhJdVlqbkwxeEtRTkVLUUJyLUF6dDZ0SlFNN1BLVzktYkoydU45V3dRNmlJQWZWSmlBdC1CcEJnTVhyUQ?oc=5"
-        },
-        {
-          "date": "2026-12-12",
-          "headline": "Rats Swap Official",
-          "source": "Binance",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0zUHNHalR1UktmSUtTLVRYWW94MGcydExxcXBDR1IwQlMzREl6M1FCSlJuR2FzTzVqUGN6aHFzZDUwUGlNSHF5d0V0TllXRmdLR1FZZ2dSbV9oc1ZnRnc?oc=5"
-        },
-        {
-          "date": "2026-12-11",
-          "headline": "Hyperliquid helped create a $1 trillion market that Binance is now dominating",
-          "source": "CryptoSlate",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMi1mb1hxZGU1WTZoSWtMcU0wU2ZtbkgzY0xyb0xUTk8tdXMwU0NQNjhUMU1pbGtIcHNmLS02cjNIOTNuQmhjYTFVR1l4OHFMczBVU1ZNWGtTN1ZibHk1TF80bFBxSGJvMnF6RXB3bGNGS2ZaMTZIVWIyWHBheXRqSF84Uy1FTlcxc3BGZm45RFFmWlpDNVhKcENxUXZ4SXlOTnU4?oc=5"
-        },
-        {
-          "date": "2026-12-11",
-          "headline": "South Asia Exclusive Referral Rumble: Invite Friends, Climb the Leaderboard and Share a 15,000 USDC Prize Pool",
-          "source": "Binance",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTWgxbFFzR3VobS1qUlphcF81NnhjOEY0RXppZUtsc3lCWjVwRXVMd3NFQlROaTN0WEdJM1ZZV05qakZjTFhrNXB6Qk1SQTRHdEZZWDQ0ZTNoNnVna0hCTGJXdUN1N0kxSzJTNHJkVF9MWnJXb3FYczJXN2FWRFBEZVlUWU5zTi01MjVHS0doSzg?oc=5"
-        },
-        {
-          "date": "2026-12-10",
-          "headline": "Crypto’s Quantum Risk: Myths & Truths",
-          "source": "Binance",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQldzTk0zRXBkN3pqdjBZM2JwWU8wSFU5dFVERlBqbWVHdHhsTVNWOUVBcVh5SzVnWUtVQXlZSlRyT3JzOEZNck5QbndLQXFFTi1yeG9GeEtCdEc2emJiUWlDUkRQMHlZMlpueUVaRmhlNXhUUU9kVTBkWjV5d2I5R29CbjFCbXQycVJR?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVVA0NUFDR2lQU3dsejBRaDRaYWhXbFZrb3lDMHZNWklXUmxBTFlJQW1wYXpLejBOWjF4TFFOTUY2am9RRWpqNXYxNGgzdk5xdDI0R3hUMUJhUWJkMlUwMVNjYUZwelByRFgzOFpJNk1sdGthMkZ0b0E2RVktc3lFeQ?oc=5"
         }
       ]
     },
@@ -321,10 +321,10 @@
       "source": "https://www.google.com/search?q=ByteDance+valuation",
       "news": [
         {
-          "date": "2026-12-13",
-          "headline": "Daily Mail owner takes stakes in SpaceX and TikTok parent",
-          "source": "Dealroom",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcHRQYVFWdlk2YWRMeHNzSFdRa3RRVHVucThfRzFadHUyWHNoWVRNc1I1a3BZQlB0aGVBQVE5WlB6YnlWNHhpd2RoZXJiQWh4NDZsUnpFUzVVaDkwYXdpMXliOWRtamdWd3Rkcm5lSzQ4SV9HemRrblJ4RzI5YjE1dHFZcjZhWE9JX0tSU2M3WC05dExCdnc?oc=5"
+          "date": "2026-12-11",
+          "headline": "TikTok’s $10 billion US deal faces scrutiny as only $2.5 billion reaches Treasury",
+          "source": "The American Bazaar",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSHNRTWk0UW5kYXY4aWJ2NVlYTG03NFFVLVVReUZiSl8tMTBQUXpzV0lZWTYzMGhtbjlldlV5dGZkSVNjTmg0bWxFMlVleld2WTFkMWFBbHNsdUlFelJkdEZPS2pnVjZtYUYzcUY3R2lRdXc0d2Z0OHg2cHpaSHFpOEpQSVl3SGoyS0pPQ19QdUV2dFFadjlUNw?oc=5"
         },
         {
           "date": "2026-12-10",
@@ -334,27 +334,27 @@
         },
         {
           "date": "2026-12-10",
-          "headline": "Trump confirms $10B federal fee on TikTok US deal, $2.5B wired so far",
-          "source": "MLQ.ai",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeklXZW8xOXplX1liV05ZLWF4SG1IRGlQUGktQW9EVmFFQVpGQU4yOEdIaFQ0R205emZLQnk0WWhodnI5di1yMTBtMTg5eDBDV2tpM05KMDVRUDlST3FkaFNSNXdlRlJJc1lPWDQ1YmdsTGhhT1NsR2VDUE1WbkNnSWdJWFlRdW93V1Fkcjc2YjNEOGE3aTNEMkVIVHlkVkRwb1lISXp6d2ExemJ3RHJTdk1IY2NFeUViUi1vX1V4MTU?oc=5"
-        },
-        {
-          "date": "2026-12-10",
           "headline": "TikTok Next 2027: The Cultural Forces Shaping What Comes Next",
           "source": "Newsroom | TikTok",
           "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9BemFuUkl5WTkzNnNuMjA2QllBemZvVlNtSzIzeWktMWxFN1pla1ZEWnYtUDNOR040dWY0LUx6cy1MNzJBY05YMXpTZk13NFJFSzJIZFdwQQ?oc=5"
-        },
-        {
-          "date": "2026-12-10",
-          "headline": "Newsroom",
-          "source": "Newsroom | TikTok",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0xSXJVYmJiUEx1SzFDX3psMVRhZlM3dFktTWk2UFN5Mmg3dmRWdUZJUjFsTy1xNmxXclk1ajBWR00wd1ltREloSFhPMXREUFBl?oc=5"
         },
         {
           "date": "2026-12-09",
           "headline": "TikTok and FIFA team up for FIFA Women's World Cup Brazil 2027™",
           "source": "Newsroom | TikTok",
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPLU1pVTROVWpCN2hHWXEtVnZQYjNES2ZUN3NHNmhXUWI4cUxjYldtWV9ySzI5cnlsS0pzUUdRbk51X1ZBWVMzYUwxdVNJd3ktdXgtdjVjM1dVRnZncTIyOTJZSFZIMjZ1LVRMRjB6UEVkN3ZfYTdmUnVLOFl3cE9lTzRhdFRZcUtVdWdxNk5tSGlQem0tUFVBcDFsZ0lCdw?oc=5"
+        },
+        {
+          "date": "2026-12-09",
+          "headline": "High Growth 30: TikTok reveals for the first time the 30 most outstanding brands of the year",
+          "source": "Newsroom | TikTok",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNOHZPNzkycFNuR09qN1QyS1pCRGhqUXhZWDM3SFoxWlJxelctUlRsZjhGXzlJUmFmV3o1R09QQVFJaWRXUWpheHZndDNvaXQ1RkVIUGltQ3pWTFZQMGREbUZnRG43eV9td2ZSSTRzMXNPLXpnVWh6ZFZUMkNMNHlZN0RScXRZaHdCYVBnYTVOODNWM1E2Q0Y5MU5MaFh2cjJzem1uX3dwODM2U0pfZmNLZjRnUHY0TnZEalc1MlRrcG1vU3RCMml3Zkg2WQ?oc=5"
+        },
+        {
+          "date": "2026-12-07",
+          "headline": "Trump administration diverts $300m TikTok settlement to DC projects",
+          "source": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWHFPRzNsbzFTYTZ2Y1AzSW1BVUtlcEtINDQtckJMVXVLOXNQMHA2VFA4eVdheGw2elJCSEc1TWkxenNSLUdBZnhVaWZfWVZEYzJvY2xLd1M2VjFFWXI2dzBZNU9xeEVjOEVJdFExdS1hUURTWUhIQ0RyU0tvSUZSeUhZVXRxZG1OR3hkRnIyMExleldHb0V3UlVYbkpwUW00VldObHh1eEw0SjjSAbABQVVfeXFMTVlTZU5CU3hvZnBLX3FHQUwtSHc2LWhQR2JTX1FZUmhRMWxGUFJBaTZ4enljLTRPNzl1QV9yTUtiTTlxcmZ2bXIzZDNDMDJ4WkVPLVNLN3Rzd1NuczFmVU1GeTZjd3Mzc3FXeFQ3NV9CWE9ZX2d2TVpoT3NMdzdnMzZGZDIzUk5VUmRIUkg2VVVnUFk5NmkyMGYyV004UHZaZnpWVGUxUFd0blE0Nm8zT18?oc=5"
         }
       ]
     },
@@ -384,22 +384,22 @@
           "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTW5ZQVhfczFRRWlnT2hCTGFlQnJQNGNSQUc1WlZBTzl0bTEyLUhNZTN5NFFMTm05WGdKV01hR2p0UXJIQnU0a2ZRUzlCc1VlelRVSFRILTM1VURhT0xSRTNCRENORzJEdXlmVnZ0RGgzUGZObG5IOGF4ekJ2ampMaTBRYXp1MGM5aDNpMmozUkZnSEtFQ1M0QVRmN3U?oc=5"
         },
         {
-          "date": "2026-12-08",
-          "headline": "Direct RF FPGA aims at use in SWaP-constrained mission-critical environments",
-          "source": "Military Embedded Systems",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPN0F5cjJBbHF4RXdycF94RzIzNlRybk5fQXc3TUt6NTZyaUt2czB3bHBjdWFCRVc4STFIaVAzU2FVd1FfUGFPeUR1Q1FlNUlsZEVQUmxOdEJYamNkVGlvVnNDQnJsaHpIZUNXZURabUJWN3YyeUZrc2VlZEtwVWpaVUJpZDdJdmhaYkVsSEs1UUJaX1VWWlVpYTFGSVVZT3B5S1RSckljbXVGYXpsLWE0RDBmRmlWWEdIRXRlXy1NaVdaLWJxZnBmeHY1VQ?oc=5"
+          "date": "2026-11-16",
+          "headline": "Altera, OQC and NVIDIA Link Quantum Processor to GPU Computing",
+          "source": "The Quantum Insider",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPS1pNNVVERUNyQURYNzViWlZVbllvbWZMZ090UlRCelhqbEw4YVZ2MGxfRGlsOC1adThfOVBHY2wydVdkQm5kX2d1SXhHOS1yekVZMmJsUlpKeVp2Q1JsQUZrLXJyejdvb3A0WG5OMUFzMlFTNnl6NGstX3E4N0RROWVwTko5TUZZZjdvMGpIb3pIamdRTzltdXJ2c2hkT21rdWhGcnFB?oc=5"
         },
         {
-          "date": "2025-12-22",
-          "headline": "Search for example designs, resources, and technical documentation.",
+          "date": "2026-10-27",
+          "headline": "Questa FPGA Pro 26.3",
           "source": "Altera",
-          "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE9zVWl1WnVGal9VbmUzVlRQMVhjanhmWjgtOHp4MWdJMWZpTkQyeWk2V0VhX0xrWjNDdEpvSQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAyWnpZakpERGFNQlB5ZEdKaHhKVzR4RFFkYzVkT3hYNHNkNFg4YVh4SWEteklFem9HZ1RDOWg1SGdiT0I3dmZsRXhXaDIzem00eXdjc05NdUJiS1RGSzdoZmhfdmgxb21GVi1KOGxackcyekVYWUtQSkt3?oc=5"
         },
         {
-          "date": "2025-11-03",
-          "headline": "Quartus® Prime Lite Edition Design Software Version 25.1 for Windows",
+          "date": "2021-09-26",
+          "headline": "Quartus® II Web Edition Design Software Version 13.0sp1 for Windows",
           "source": "Altera",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdno4c0JTVEI3dHZZZWRZRm9lWW0tejNpS3BEZWNVdUlDRzFEaHBMR3VpQkQ1ODhyc3ZkV1lLY09sTWdyTml1RHFraE1Td3RxbmgwRnMwTjZRd1J4N3NhX0pBakFHQzUzRnhsR1hPYjE0d0NtVjJVazk5aDltMEpEVlYyUHZvWnVyQU5EaGp5SFBRM3lpTENWQzBOeFB5THFRZ3JGZVpEckVRcEJ0YVVQdXBCRl9BMHl2bEgw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRE52aVBXNXB6VmxoVzg2dXU5TFYySXpYSjJlR1pUeXZoSXQyWE90cFVjeVNxTkU3UDlVd1IwOGFSa1dwRmhVUzBrRlBLMzRKU2Q1Uk03a004U3NUbzFQWVBFRG9FY05oWjJvbEFiQUx4OHpSbnprQnpwaDBWbWQxbGN2UnhMNGwzSHJiUjhBT21aMkFSZ3NwNjJZLVZaOFBlN2JPSlNLbE0zemJLazc5Sm1Oa0cxMlFqdkE?oc=5"
         }
       ]
     },
@@ -411,10 +411,22 @@
       "source": "https://www.google.com/search?q=Vantage+Data+Centers",
       "news": [
         {
-          "date": "2026-12-11",
-          "headline": "See nighttime construction photos of Port Washington's AI data center",
+          "date": "2026-12-14",
+          "headline": "AIIM buys hyperscale data centre in South Africa from Vantage Data Centers",
+          "source": "Developing Telecoms",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQTEdDRTJoZGZDZWRaMmJ1bktBSWNZZWZieWF1SmFhUFVESEctSzV3YTRLVlhURnFZODdlWU16Q2hxSTNMT2F4cUVDY01ocDRQajVxS2thM2dkZ3h4MWVvVEwySzZoR19qMmluVnJFLVB6QVd1OUxER3VWMDAxdFYzVWV0aUJIM1hHaHYxdDBSSk4tRTk5UmdWZjM5VTdfekN4TWpaZmJKMFY1N1lGbkRxSWFtUE0tVWNlNHhpakFzaG40dUtKRGxTTjdyVVRhSFNKX2lhejhHbVdidjhJWmphb3BsOUhuM3E3VndHQ1Nn?oc=5"
+        },
+        {
+          "date": "2026-12-14",
+          "headline": "Port data center developers wage multimillion-dollar ad campaign",
           "source": "Milwaukee Journal Sentinel",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOa25qc1hXVXRCS3A3Wm9FcXBKRnFsU0E1dERwSUhHTmJTaVRaTi0xZll6M2VZRjRMdGRySjhrdWJJY1l4NE11eXZubDB6c3ZyQVphaGpaaGlUX0hlYW1MUTRGS3NkSHZDSUNfSkZqbUNYSEZaSERQVE04YzdrcWxhcTI0MkhlVmtQVVZsWE5BY1U5NXc0QW9Cb3ZGMFhwSkNVQU9pRVBSMWJBZ1BqUlpVYXBudjIzZXF5Y3RlTkNFSGdLbXdYeXJxVUFB?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOa2lHMGNRZzZEbkZ3SVVQZWtNeFpUVDI0VUdVdnBDcEZxSE9POVFCR2lEVjc0WHcwSEw0Q1pZVEpIRGotWW00UzdrUTBBUG93Xzc0NW5sU0FCbW9kZWU5dEdkcWVlNkkzZWE1emFtY1cyZ2FHd2FSXzA2TUNHOUlULTBRSExjNHMxdmtEY0R4dElIUk9CY0Vab1dXQTJvdzh4cHZrT1l5bUFrdzVlT2VqT3VJYkgzdEk1bUFuUVN2V0RQYW53RlJkZ1hBeWJxQ1ZZSUNNbms0X1JQRzE4UnN1SVFmeUZSRE0zTzRqdkEtVVhJVG5xcC1ycFJJLVBiNV9x?oc=5"
+        },
+        {
+          "date": "2026-12-13",
+          "headline": "United Way of Abilene Collaborates with Oracle, OpenAI, Crusoe, and Vantage to Expand Housing Assistance in Texas",
+          "source": "Vantage Data Centers",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNelZ4bU50RUVWa0lfMDE0UV9mbnJqT2VhNjVHX1RWaEJvTXRLUkVhWmpPTWNhUUhTM2kzTVJ4OC1HUmRlMFpMcHc4NG5zMW42dzFLRGJBa3pTYldYcGgxa2pzLWZwVDVXZ29ZcmlldU5yOU1MN0ZhRHM1OVRWRVBuSTdrOTE3OHZhek4xSWRaOHkzUlBWWUM1VmlhbnNHQlk4YVpReEloSEx0V19GdDhHdGx5cjBob2Z2eGsxNUxkZXBtT1J4N0hSbUNEUmMwTGRpVEpBUmVn?oc=5"
         },
         {
           "date": "2026-12-11",
@@ -423,22 +435,10 @@
           "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPS2FMYnl2YUwxbFM4SF9KcDJ0VlYzemM2V3k2SHF5cl8wSkJKUlBPNnVjNGhoSDAzWU83RElfcTMzVnRvRExUbHRJMkpJdjBTdFgzQ0lQM2ZGcnZDb3c0aS1iRVk1TG10aUNSX3pnbTJSLUhFMGotQjBUZ3BXQmVMaDNST05tYnpWWWlkSkpvRVhMX1VScnlWUnU1cFJZSjAzbWU5QlB5Q1dnRExBYkgwUURYOW8zb0RVcnJaS2tkWQ?oc=5"
         },
         {
-          "date": "2026-12-10",
-          "headline": "United Way of Abilene Collaborates with Oracle, OpenAI, Crusoe, and Vantage to Expand Housing Assistance in Texas",
-          "source": "Vantage Data Centers",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNelZ4bU50RUVWa0lfMDE0UV9mbnJqT2VhNjVHX1RWaEJvTXRLUkVhWmpPTWNhUUhTM2kzTVJ4OC1HUmRlMFpMcHc4NG5zMW42dzFLRGJBa3pTYldYcGgxa2pzLWZwVDVXZ29ZcmlldU5yOU1MN0ZhRHM1OVRWRVBuSTdrOTE3OHZhek4xSWRaOHkzUlBWWUM1VmlhbnNHQlk4YVpReEloSEx0V19GdDhHdGx5cjBob2Z2eGsxNUxkZXBtT1J4N0hSbUNEUmMwTGRpVEpBUmVn?oc=5"
-        },
-        {
           "date": "2026-12-09",
           "headline": "Vantage Data Centers builds park and rides for Frontier Campus",
           "source": "BigCountryHomepage.com",
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRHk3bTNWc1paYnlJNW5LTUp3b3R5a3ZuVEhpaFlEa3BJQWNXdXdrWGFyTmRqanBWcVpvczNrZVZHaGlOT1d5UEVpejJYeWRLU3o4S1FDX3c5ZjFCd1pTN09fb2RtT2lYbDMyNXZEc1VOU2xZa2hwdHpMR05EYTJkU3pScUVTR3VOdDZfX2JYdkdTanNqei1wMFJlRWtid0pENmhqUnl30gGrAUFVX3lxTE5hblVOVlRHb19leV9UTVFXb0FycFRPT2p3akpmYjJEVXdCSS1laWF4SC1KUk5jbjlqM0NtV1ZGaUtpNGU2VU5SQmYzVkFpVWllalBMOExmVTZQTUdEbDg3aU1pNzRBMHdPN2NUcjBYajZ6c3h3OEYtdEFCcEI1aDNHWHZ5RUZPRXM2a0RVZjVGRWQxZ2p3Z0ttRHJVSEVtamx6cFo4TVVWRzl0RQ?oc=5"
-        },
-        {
-          "date": "2026-12-08",
-          "headline": "Regulators approve power plant for Denver developer's $2.1B data center campus",
-          "source": "The Business Journals",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQanBOcE1rT2RLWnRPTnFaNXdDVmNoUVhwdlBnT3lCa3ExMXFOS25uN19aWlVERWxSdmlicktDajFILW9GbEQyakE2UFpaWVRjblNBY3BxVlRJRVUtOHVORmdWazN6alBOTG1TbHNhbHJLNkVKVXk5Rm9fYk5tcjAybm51eVp4WEgzYUlrZ04tbU4xZFc1eVFFV0lIRjlCdWlEYWpaemRmYw?oc=5"
         },
         {
           "date": "2026-12-07",
@@ -462,16 +462,16 @@
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPT2x3X1EzQWdxbzVxYm4zMDY2ekV2QzFBTDE4LTlscWE4UFJQRy01Wm1EZzl3VGtXSWV2V25FT253MVNqUWlUSF91LWRiZ2tXNmotN2lEenF1aXpZbGRVbXYxU3Y3UUlwMU9neUpfdk1PNHh0Rllud0ZYTXE1SnhQVHJtdjFtcU1OUk9JNXZrbUtZcnZqM1htWm85S1FVS3V4bXFLQQ?oc=5"
         },
         {
-          "date": "2026-12-08",
-          "headline": "Khazna finishes constructing the first 200 MW of 5 GW UAE–US AI Campus",
-          "source": "W.Media",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcUVUZThmR3pwRkdteWVsYm93TFNNVWJMOG16VEh6QjNqV1ViNVZrUkN5R00wcTY0QXBTOGlrUEw4cU9lNUo2QWZFZGxZVmVtcmVDRjJ4bTVac1V2QTI3ZzRBdjdyTkFLQUNhTlFWUHdWUWZpeGE1VGpYdXczbVVNclZvOFdhWk14Z0E5UXFfQQ?oc=5"
-        },
-        {
           "date": "2026-10-09",
           "headline": "Behind Khazna's Roadmap to 100% Carbon-Free Cooling by 2035",
           "source": "Data Centre Magazine",
           "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcllVbWl5R2tQeE1mRXl4V2lGNGtqeXFRbjd2TEpJTGtRVG1fQVZmVmR6MkRmRVpkYkdiSDRKTmtkNFJFQTZTWURoc2hpOExWOVZKWldzT1lSMDRPX2dyeVJkaHJVQUw2WlNGQ1dfc3ljLTNETWNXbDlxUnFfZ1E3MW5IRkN2X1lubnd2cjJBRUVYTVFOc2dpb1VFZjZEeFpCXy1V?oc=5"
+        },
+        {
+          "date": "2026-09-15",
+          "headline": "Khazna Data Centers and Siemens Sign MoU to Advance Next-Generation AI Data Center Infrastructure",
+          "source": "SaudiGulf Projects",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVko0N1RvbzhPNHJHTXNHcVY5bWVFdGJEWFdUQ3lXZW9PQzUtMS1pbVZHMFlWU1BpOERkX1FoY0NrcmwzSXlUa01aX3hTUGJSMkRGVzk3OURaQ0lsTElWM2FOREZyb2tJWG9MbWdoQ2lDaTJuR0M3enE0SUpRRExULXcxTE56bkF0MGZWRXIzdjlhWnJjOHE2LU51VUJ6bVpLX2ZDN2h2Yw?oc=5"
         },
         {
           "date": "2026-02-06",
@@ -501,22 +501,22 @@
       "source": "https://www.google.com/search?q=Campus+AI+startup",
       "news": [
         {
+          "date": "2026-12-14",
+          "headline": "Quinnipiac student allegedly created AI-generated photo of gunman that sparked campus lockdown",
+          "source": "New York Post",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSGtwMnVrNW1mQkFvajJiZmIwMXN6UVBnNGlITkw3bEY0ZDh4dGtWbGptUThJNjlUWU9zSDFwVTI3RjQxVnVoNGR0WWdGWVZYNFRXNlJnb29UdDJPLVJvOS1JdjZWaVMtTVlHVEdzcjRnX0Z5cjYtVW9FUDMwZkdRbmJXcXJqUF8tSDdZdGZERThxLTBYRFNUODV4b1VkOFo0azdmdjJEOUhHRHIyazQzaW9zTkhEMWs5TmpqVnp3S1ZLRHdPV2c?oc=5"
+        },
+        {
+          "date": "2026-12-14",
+          "headline": "Huawei pushes AI campus networking to 95%",
+          "source": "NAI500",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBGUHRBY3Q4a1V0UUd5ZjRoc1NCejdyQTItYVY5V3NxY0RYRWpiRGRudE5LMFd5NGk2VGxLeW1PNllpQVlFZW1lNlllUFNzdVVmRGNyV3BwOHU5NkFFQWJwLVJVZENubVpiVGhnYVFlRWVMZTNBUG5Od2pmT25WZw?oc=5"
+        },
+        {
           "date": "2026-12-13",
-          "headline": "The World’s Hardest Math Class Has a Brutal New Problem—and AI Can’t Solve It",
-          "source": "WSJ",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5aeTR1ME95LUppSEF3ZUNKcFBoR2lmdW9kNmUyNnAyRzBVYkt6WVhpdkd4YTBTTVJucjVVNWFfR2NhVUZNNVpTYWI5ZHVVdk0zYjI2TWt4VkJTQ0dmNkhqREF1U19jdUlEa21QbnFoOGlPUU0?oc=5"
-        },
-        {
-          "date": "2026-12-10",
-          "headline": "Now-former Quinnipiac University student accused of creating AI photo of fake gunman on campus: Police",
-          "source": "WTNH.com",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNNGx5dUJuX21DVk04ZnR1MW1HVnd5bGhnNTNoaFdEQWpHODg4QlBDS1hsT1FaMFBaeTNXUXduMXR6WWt6c09KUDY0OHR1bFlFQ1R5MURUUFlwZlJRaHd5Z2NMVGN6ZFI2ek94M2lTMmFvX2FRaGdyRVpOT1Z1V2F1TENfMmQ1SWFoX01RYkZmWExtR0NaVTM4bW1HQ1Y3RFRoT05ZMWotUk5xXzZFZ1NfLWVpaWZlSEt4Tl9yNU02T3V3eGJGZ1J5R0JUcnFWUm0tNjl3WUhUekVQZEdaRXlDUk9oa05yd0h2TFHSAe8BQVVfeXFMUFJ5NWQ5WmFZcmRNSkZaQjliZ09veU9tUFltUzJxbjkzb3BqNXZES2xRekpENWQwcVh3TkFfUVd6UVBCc1hoTHJPOEdvU1ZBU0pkV3BpUE1TRURCREZkb0J6QVZNcnZraVgtSzcxMUV6N0hreGNEZ2dlOFJwRzFKcHNkN2hQM1J6SDhtRnJVX1pDSnd4TnFKQTZuTzJqcVVtSC1QZzhyMG5aVFp1NzgwODFvSHdBUHllRndSNmxMSWp6bmJhQ21Id29aYi02MWppeHI5N0ZZSk0wWDJTSndxUDB6Q1BheFA3bHo5ZWJfM1E?oc=5"
-        },
-        {
-          "date": "2026-12-10",
-          "headline": "SpaceX says Arizona county approves supercomputer campus",
-          "source": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQY2FfaG55MTZ2VHA2Nko4SlhrMVRBUWhiVTktNXh6akI2UGZlT1FPRFdLcHFCRmFRVlVZSG1uMC1XV3E2YTVvQ1ZCalFpX3Y2LThjV3ZGMjlwZW9xVFJTZmxRZTl6SmJveDdweDdPQnNENzQ0empZRVVmeXQwRGJsVXlyY01YcG1TeG5IRFc1UkNQbF9aTFBzSVB0LWZQV2Rk?oc=5"
+          "headline": "Chiang talks campus security, AI, Title IX policy in interview with The Daily",
+          "source": "The Daily Northwestern",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWXoySEVjOWNkQW42VUMxeHFKZ1IwVUhLVFd6NTgyTC1INmRWVS1nZnVjUWpYZjhSMkJmMEdNY0Y1enVqbDJoVng5dFhXSl90OUJRYVVOQlg2TkV0VC04dVNDVGozeDB5MVF3M3VuQTZCU0xUVDB6Z25mVC1MMEZiTzEwcTNVYlFsX1VXMnRjLVk5d1NENlotb25nRlI1bGhCTEFMNjRiUWNWQXpKZjcxME9vUVQ3Y1Q1UUJwRTR0NWI5dw?oc=5"
         },
         {
           "date": "2026-11-20",
